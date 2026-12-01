@@ -1,5 +1,26 @@
 Sections:
   NewApp:
+    common.clearSearch:
+      en: "Clear search"
+      ru: "Очистить поиск"
+      cs: "Vymazat hledání"
+      fr: "Effacer la recherche"
+      az: "Axtarışı təmizlə"
+      de: "Suche löschen"
+      es: "Borrar búsqueda"
+      it: "Cancella ricerca"
+      pt: "Limpar pesquisa"
+      uk: "Очистити пошук"
+      sk: "Vymazať vyhľadávanie"
+      sr: "Обриши претрагу"
+      hy: "Մաքրել որոնումը"
+      kk: "Іздеуді тазарту"
+      ms: "Kosongkan carian"
+      tg: "Тоза кардани ҷустуҷӯ"
+      uz: "Qidiruvni tozalash"
+      zh: "清除搜索"
+      vi: "Xóa tìm kiếm"
+      th: "ล้างการค้นหา"
     radar.change:
       en: "Change"
       ru: "Изменить"
