@@ -1,5 +1,68 @@
 Sections:
   NewApp:
+    slides.skip:
+      en: Skip
+      ru: Пропустить
+      cs: Přeskočit
+      fr: Passer
+      az: Keç
+      de: Überspringen
+      es: Omitir
+      it: Salta
+      pt: Pular
+      uk: Пропустити
+      sk: Preskočiť
+      sr: Прескочи
+      hy: Բաց թողնել
+      kk: Өткізіп жіберу
+      ms: Langkau
+      tg: Гузаронидан
+      uz: O‘tkazib yuborish
+      zh: 跳过
+      vi: Bỏ qua
+      th: ข้าม
+    slides.next:
+      en: Next
+      ru: Далее
+      cs: Další
+      fr: Suivant
+      az: Növbəti
+      de: Weiter
+      es: Siguiente
+      it: Avanti
+      pt: Avançar
+      uk: Далі
+      sk: Ďalej
+      sr: Даље
+      hy: Հաջորդը
+      kk: Келесі
+      ms: Seterusnya
+      tg: Баъдӣ
+      uz: Keyingi
+      zh: 下一步
+      vi: Tiếp theo
+      th: ถัดไป
+    menu.howToUse:
+      en: How to use
+      ru: Как пользоваться
+      cs: Jak službu používat
+      fr: Mode d’emploi
+      az: Necə istifadə etməli
+      de: So funktioniert’s
+      es: Cómo usar el servicio
+      it: Come funziona
+      pt: Como usar
+      uk: Як користуватися
+      sk: Ako službu používať
+      sr: Како се користи
+      hy: Ինչպես օգտվել
+      kk: Қалай пайдалануға болады
+      ms: Cara menggunakan
+      tg: Тарзи истифода
+      uz: Qanday foydalaniladi
+      zh: 使用方法
+      vi: Cách sử dụng
+      th: วิธีใช้งาน
     common.clearSearch:
       en: "Clear search"
       ru: "Очистить поиск"
