@@ -60,6 +60,10 @@ Sections:
     DocumentPhotoUploadTooOften:
       en: "This document has just been uploaded. Please wait {0} s before sending it again"
       ru: "Этот документ только что был загружен. Подождите {0} с, прежде чем отправлять его снова"
+    DocumentPhotoLivenessOnly:
+      en: "This photo is taken only during the liveness check, it cannot be uploaded"
+      ru: "Это фото делается только при проверке, что вы живой человек, загрузить его нельзя"
+      vi: "Ảnh này chỉ được chụp trong bước xác minh khuôn mặt, không thể tải lên"
     DocumentPhotoReplacedNotification:
       en: "📄 A customer re-sent a document"
       ru: "📄 Клиент перезагрузил документ"
@@ -2970,6 +2974,10 @@ Sections:
     ChatWrongImage:
       en: Error. There are not enough number of images or wrong keys.
       ru: Ошибка. Недостаточное количество изображений или неправильные ключи.
+    LivenessFailedTryAgain:
+      en: "The liveness check was not passed. Please try again: hold the phone in front of your face in good light and follow the prompts on the screen."
+      ru: "Проверка не пройдена. Попробуйте ещё раз: держите телефон перед лицом при хорошем освещении и следуйте подсказкам на экране."
+      vi: "Chưa vượt qua bước xác minh khuôn mặt. Vui lòng thử lại: giữ điện thoại trước mặt ở nơi đủ sáng và làm theo hướng dẫn trên màn hình."
     ChatEmptyStepId:
       en: Error. GUID step is empty.
       ru: Ошибка. GUID ответа пустой.

@@ -3324,21 +3324,51 @@ Sections:
     selfie-quest.look:
       en: "Please look at the camera"
       ru: "Пожалуйста смотрите в камеру"
+      vi: "Vui lòng nhìn vào camera"
     selfie-quest.eye:
       en: "Close your eyes for 5 seconds"
       ru: "Закройте глаза на 5 секунд"
+      vi: "Nhắm mắt trong 5 giây"
     selfie-quest.mouth:
       en: "Open your mouth for 5 seconds"
       ru: "Откройте рот на 5 секунд"
+      vi: "Há miệng trong 5 giây"
     selfie-quest.smile:
       en: "Smile for 5 seconds"
       ru: "Улыбнитесь на 5 секунд"
+      vi: "Mỉm cười trong 5 giây"
     selfie-quest.no-smile:
       en: "Don`t smile for 5 seconds"
       ru: "Не улыбайтесь 5 секунд"
+      vi: "Không cười trong 5 giây"
     selfie-quest.face-not-visible:
       en: "Face not visible"
       ru: "Не видно лицо"
+      vi: "Không thấy khuôn mặt"
+    liveness.look-straight:
+      en: "Look straight at the camera"
+      ru: "Смотрите прямо в камеру"
+      vi: "Nhìn thẳng vào camera"
+    liveness.turn-left:
+      en: "Turn your head to the left"
+      ru: "Поверните голову влево"
+      vi: "Quay đầu sang trái"
+    liveness.turn-right:
+      en: "Turn your head to the right"
+      ru: "Поверните голову вправо"
+      vi: "Quay đầu sang phải"
+    liveness.hold-still:
+      en: "Look straight at the camera and hold still"
+      ru: "Смотрите прямо в камеру и не двигайтесь"
+      vi: "Nhìn thẳng vào camera và giữ yên"
+    liveness.come-closer:
+      en: "Move closer to the camera"
+      ru: "Поднесите камеру ближе к лицу"
+      vi: "Đưa mặt lại gần camera hơn"
+    liveness.face-not-visible:
+      en: "Face not visible. Hold the phone in front of your face"
+      ru: "Не видно лица. Держите телефон перед лицом"
+      vi: "Không thấy khuôn mặt. Hãy giữ điện thoại trước mặt"
     quest-one-task:
       en: "by completing {taskCount} task, follow the instructions on the screen"
       ru: "выполнив {taskCount} задание, следуйте инструкциям на экране"
