@@ -13615,6 +13615,74 @@ Sections:
       en: Load location photos
       ge: ატვირთეთ ადგილმდებარეობის სურათი
       ru: Загрузите фотографии места
+    cars.editor.StateWatch.Hint:
+      cs: 'Stav se obnovuje sám: každých 5 s, dokud je otevřena tato záložka, a každé 2 s po dobu 30 s po příkazu'
+      en: 'The state refreshes by itself: every 5 s while this tab is open, and every 2 s for 30 s after a command'
+      ru: 'Состояние обновляется само: каждые 5 с, пока открыта эта вкладка, и каждые 2 с в течение 30 с после команды'
+    cars.editor.StateWatch.Paused:
+      cs: 'automatické obnovování pozastaveno: 10 min bez aktivity'
+      en: 'auto-refresh paused: no activity for 10 min'
+      ru: 'автообновление на паузе: 10 мин без действий'
+    cars.editor.StateWatch.ServerError:
+      cs: 'chyba serveru {{status}}'
+      en: 'server error {{status}}'
+      ru: 'ошибка сервера {{status}}'
+    cars.editor.StateWatch.NoConnection:
+      cs: 'žádné spojení se serverem'
+      en: 'no connection to the server'
+      ru: 'нет связи с сервером'
+    cars.editor.StateWatch.FailedSince:
+      cs: 'neobnoveno: {{why}}; zobrazen stav z {{time}}'
+      en: 'not refreshed: {{why}}; shown as of {{time}}'
+      ru: 'не обновилось: {{why}}; показано на {{time}}'
+    cars.editor.StateWatch.Failed:
+      cs: 'stav se nepodařilo získat: {{why}}'
+      en: 'could not get the state: {{why}}'
+      ru: 'не удалось получить состояние: {{why}}'
+    cars.editor.StateWatch.UpdatedAt:
+      cs: 'obnoveno v {{time}}'
+      en: 'updated at {{time}}'
+      ru: 'обновлено в {{time}}'
+    cars.editor.StateWatch.CommandDone:
+      cs: '„{{cmd}}“ – vůz potvrdil za {{s}} s'
+      en: '"{{cmd}}": the car confirmed in {{s}} s'
+      ru: '«{{cmd}}» — машина подтвердила через {{s}} с'
+    cars.editor.StateWatch.ModeDone:
+      cs: '„{{cmd}}“ – režim se změnil'
+      en: '"{{cmd}}": the mode changed'
+      ru: '«{{cmd}}» — режим сменился'
+    cars.editor.StateWatch.CommandAlready:
+      cs: '„{{cmd}}“ – odesláno v {{time}}; vůz byl v tomto stavu už před příkazem'
+      en: '"{{cmd}}": sent at {{time}}; the car was already in this state before the command'
+      ru: '«{{cmd}}» — отправлено в {{time}}; машина и до команды была в этом состоянии'
+    cars.editor.StateWatch.CommandTimeout:
+      cs: '„{{cmd}}“ – vůz nepotvrdil do 30 s'
+      en: '"{{cmd}}": the car did not confirm within 30 s'
+      ru: '«{{cmd}}» — машина не подтвердила за 30 с'
+    cars.editor.StateWatch.ModeTimeout:
+      cs: '„{{cmd}}“ – režim se do 30 s nezměnil'
+      en: '"{{cmd}}": the mode did not change within 30 s'
+      ru: '«{{cmd}}» — режим не сменился за 30 с'
+    cars.editor.StateWatch.CarOffline:
+      cs: ' (vůz je offline)'
+      en: ' (the car is offline)'
+      ru: ' (машина не на связи)'
+    cars.editor.StateWatch.CommandUnknown:
+      cs: '„{{cmd}}“ – odesláno v {{time}}; vůz tento stav nehlásí'
+      en: '"{{cmd}}": sent at {{time}}; the car does not report this state'
+      ru: '«{{cmd}}» — отправлено в {{time}}; машина не сообщает это состояние'
+    cars.editor.StateWatch.CommandSent:
+      cs: '„{{cmd}}“ – odesláno v {{time}}'
+      en: '"{{cmd}}": sent at {{time}}'
+      ru: '«{{cmd}}» — отправлено в {{time}}'
+    cars.editor.StateWatch.CommandWaiting:
+      cs: '„{{cmd}}“ – odesláno v {{time}}, čekáme na vůz ({{s}} s)…'
+      en: '"{{cmd}}": sent at {{time}}, waiting for the car ({{s}} s)…'
+      ru: '«{{cmd}}» — отправлено в {{time}}, ждём машину ({{s}} с)…'
+    cars.editor.StateWatch.CommandPolling:
+      cs: '„{{cmd}}“ – odesláno v {{time}}, stav se obnovuje každé 2 s ({{s}} s)…'
+      en: '"{{cmd}}": sent at {{time}}, the state refreshes every 2 s ({{s}} s)…'
+      ru: '«{{cmd}}» — отправлено в {{time}}, состояние обновляется каждые 2 с ({{s}} с)…'
   ProfileFrontend:
     app.GENERICERROR:
       cs: Něco se porouchalo. Zkuste opakovat činnost později.

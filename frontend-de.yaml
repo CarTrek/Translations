@@ -5520,6 +5520,40 @@ Sections:
       de: Verfügbare Platzhalter
     export.template.REJECTED:
       de: "Die Vorlage wurde nicht akzeptiert:"
+    cars.editor.StateWatch.Hint:
+      de: 'Der Zustand aktualisiert sich selbst: alle 5 s, solange dieser Tab geöffnet ist, und nach einem Befehl 30 s lang alle 2 s'
+    cars.editor.StateWatch.Paused:
+      de: 'automatische Aktualisierung pausiert: 10 Min. ohne Aktivität'
+    cars.editor.StateWatch.ServerError:
+      de: 'Serverfehler {{status}}'
+    cars.editor.StateWatch.NoConnection:
+      de: 'keine Verbindung zum Server'
+    cars.editor.StateWatch.FailedSince:
+      de: 'nicht aktualisiert: {{why}}; Stand von {{time}}'
+    cars.editor.StateWatch.Failed:
+      de: 'Zustand konnte nicht abgerufen werden: {{why}}'
+    cars.editor.StateWatch.UpdatedAt:
+      de: 'aktualisiert um {{time}}'
+    cars.editor.StateWatch.CommandDone:
+      de: '„{{cmd}}“ – das Fahrzeug hat nach {{s}} s bestätigt'
+    cars.editor.StateWatch.ModeDone:
+      de: '„{{cmd}}“ – der Modus wurde geändert'
+    cars.editor.StateWatch.CommandAlready:
+      de: '„{{cmd}}“ – gesendet um {{time}}; das Fahrzeug war schon vor dem Befehl in diesem Zustand'
+    cars.editor.StateWatch.CommandTimeout:
+      de: '„{{cmd}}“ – das Fahrzeug hat innerhalb von 30 s nicht bestätigt'
+    cars.editor.StateWatch.ModeTimeout:
+      de: '„{{cmd}}“ – der Modus hat sich innerhalb von 30 s nicht geändert'
+    cars.editor.StateWatch.CarOffline:
+      de: ' (Fahrzeug ist offline)'
+    cars.editor.StateWatch.CommandUnknown:
+      de: '„{{cmd}}“ – gesendet um {{time}}; das Fahrzeug meldet diesen Zustand nicht'
+    cars.editor.StateWatch.CommandSent:
+      de: '„{{cmd}}“ – gesendet um {{time}}'
+    cars.editor.StateWatch.CommandWaiting:
+      de: '„{{cmd}}“ – gesendet um {{time}}, warten auf das Fahrzeug ({{s}} s)…'
+    cars.editor.StateWatch.CommandPolling:
+      de: '„{{cmd}}“ – gesendet um {{time}}, der Zustand wird alle 2 s aktualisiert ({{s}} s)…'
   ProfileFrontend:
     app.GENERICERROR:
       de: Etwas ist schief gelaufen. Bitte versuchen Sie es später erneut...
