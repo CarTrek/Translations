@@ -348,6 +348,15 @@ Sections:
     card-v2.button-tech-tasks:
       en: "📋 Tasks"
       ru: "📋 Задачи"
+    card-v2.button-tech-unfix-coordinates:
+      en: "Satellites On"
+      ru: "Включить спутники"
+    technician.satellites-forbidden:
+      en: "You do not have permission to change this vehicle's coordinates."
+      ru: "Недостаточно прав для изменения координат автомобиля."
+    technician.satellites-error:
+      en: "Could not enable satellite coordinates. Please try again."
+      ru: "Не удалось включить спутники. Попробуйте ещё раз."
     technician.button.tasks:
       en: "Car tasks"
       ru: "Задачи по машине"
