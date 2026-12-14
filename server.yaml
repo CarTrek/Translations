@@ -1246,6 +1246,9 @@ Sections:
     RightSmsCommand:
       en: 'Execute SMS command'
       ru: 'Выполнять СМС команды'
+    RightPresetCommand:
+      en: 'Send the hardware config commands from the "Control" tab'
+      ru: 'Отправлять команды из настроек оборудования на вкладке «Управление»'
     CustomCommandSent:
       en: 'A custom command was sent'
       ru: 'Отправлена произвольная команда'

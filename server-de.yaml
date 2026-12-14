@@ -626,6 +626,8 @@ Sections:
       de: 'Benutzerdefinierten Befehl ausführen'
     RightSmsCommand:
       de: 'SMS-Befehl ausführen'
+    RightPresetCommand:
+      de: 'Befehle aus der Hardware-Konfiguration auf dem Reiter „Steuerung“ senden'
     CustomCommandSent:
       de: 'Ein benutzerdefinierter Befehl wurde gesendet'
     FailedNoNeedToRefuelThisTypeOfVehicle:
