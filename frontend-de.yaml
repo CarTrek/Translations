@@ -2694,6 +2694,8 @@ Sections:
       de: Mit Versicherung
     clients.editor.UnderSupervision:
       de: Unter Kontrolle
+    clients.editor.MarketingPushDisabled:
+      de: Keine Werbe-Push-Benachrichtigungen
     clients.editor.MakeZeroBalance:
       de: Schulden bezahlen
     clients.editor.PassportNumber:

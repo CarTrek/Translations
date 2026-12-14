@@ -6749,6 +6749,10 @@ Sections:
       en: Under control
       ge: კონტროლის ქვეშ
       ru: На контроле
+    clients.editor.MarketingPushDisabled:
+      cs: Nepřijímat reklamní push oznámení
+      en: No marketing push notifications
+      ru: Не получать рекламные рассылки
     clients.editor.MakeZeroBalance:
       cs: úprava klienta vynulovat stav
       en: To pay the debt
