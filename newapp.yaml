@@ -8148,6 +8148,27 @@ Sections:
       zh: 规划路线
       vi: Chỉ đường
       th: ขอเส้นทาง
+    common.offline:
+      en: "No internet connection"
+      ru: "Нет подключения к интернету"
+      cs: "Bez připojení k internetu"
+      fr: "Pas de connexion Internet"
+      az: "İnternet bağlantısı yoxdur"
+      de: "Keine Internetverbindung"
+      es: "Sin conexión a internet"
+      it: "Nessuna connessione a Internet"
+      pt: "Sem ligação à Internet"
+      uk: "Немає підключення до інтернету"
+      sk: "Bez pripojenia na internet"
+      sr: "Нема интернет везе"
+      hy: "Ինտերնետ կապ չկա"
+      kk: "Интернет байланысы жоқ"
+      ms: "Tiada sambungan Internet"
+      tg: "Пайвастшавӣ ба интернет нест"
+      uz: "Internetga ulanish yo‘q"
+      zh: "无网络连接"
+      vi: "Không có kết nối Internet"
+      th: "ไม่มีการเชื่อมต่ออินเทอร์เน็ต"
     common.loading:
       en: Loading…
       ru: Загрузка…
