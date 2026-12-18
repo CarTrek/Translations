@@ -8610,6 +8610,27 @@ Sections:
       zh: 服务暂时不可用
       vi: Dịch vụ tạm thời không khả dụng
       th: บริการไม่พร้อมใช้งานชั่วคราว
+    support.guestPrompt:
+      en: Need any help?
+      ru: Нужна помощь?
+      cs: Potřebujete poradit?
+      fr: Besoin d’aide ?
+      az: Köməyə ehtiyacınız var?
+      de: Brauchen Sie Hilfe?
+      es: ¿Necesitas ayuda?
+      it: Hai bisogno di aiuto?
+      pt: Precisa de ajuda?
+      uk: Потрібна допомога?
+      sk: Potrebujete poradiť?
+      sr: Треба вам помоћ?
+      hy: Օգնության կարիք ունե՞ք։
+      kk: Көмек керек пе?
+      ms: Perlukan bantuan?
+      tg: Ба кумак ниёз доред?
+      uz: Yordam kerakmi?
+      zh: 需要帮助吗？
+      vi: Bạn cần trợ giúp?
+      th: ต้องการความช่วยเหลือไหม?
     support.chat:
       en: Support chat
       ru: Чат поддержки
