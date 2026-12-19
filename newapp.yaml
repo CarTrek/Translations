@@ -5460,6 +5460,216 @@ Sections:
       uz: 'Bonuslar: {amount} {currency}'
       vi: 'Tiền thưởng: {amount} {currency}'
       zh: '奖励：{amount} {currency}'
+    menu.cards.ridesHistory:
+      en: Trips and expenses
+      ru: История поездок и расходов
+      az: Səfərləriniz və xərcləriniz
+      cs: Přehled vašich jízd a výdajů
+      de: Deine Fahrten und Ausgaben
+      es: Resumen de viajes y gastos
+      fr: Aperçu de vos trajets et dépenses
+      hy: Ձեր ուղևորություններն ու ծախսերը
+      it: Riepilogo dei viaggi e delle spese
+      kk: Сапарлар мен шығындар тарихы
+      ms: Ringkasan perjalanan dan perbelanjaan anda
+      pt: Resumo das viagens e despesas
+      sk: Prehľad vašich jázd a výdavkov
+      sr: Преглед вожњи и трошкова
+      tg: Шарҳи сафарҳо ва хароҷоти шумо
+      th: สรุปการเดินทางและค่าใช้จ่ายของคุณ
+      uk: Огляд поїздок і витрат
+      uz: Safarlaringiz va xarajatlaringiz
+      vi: Tổng quan chuyến đi và chi phí
+      zh: 查看行程和费用
+    menu.cards.paymentMethods:
+      en: Manage your payment cards
+      ru: Управление банковскими картами
+      az: Ödəniş kartlarınızı idarə edin
+      cs: Spravujte své platební karty
+      de: Zahlungskarten verwalten
+      es: Gestiona tus tarjetas de pago
+      fr: Gérez vos cartes bancaires
+      hy: Կառավարեք ձեր վճարային քարտերը
+      it: Gestisci le tue carte di pagamento
+      kk: Төлем карталарын басқару
+      ms: Urus kad pembayaran anda
+      pt: Gerencie seus cartões de pagamento
+      sk: Spravujte svoje platobné karty
+      sr: Управљајте платним картицама
+      tg: Кортҳои пардохти худро идора кунед
+      th: จัดการบัตรชำระเงินของคุณ
+      uk: Керуйте платіжними картками
+      uz: Toʻlov kartalaringizni boshqaring
+      vi: Quản lý thẻ thanh toán của bạn
+      zh: 管理您的支付卡
+    menu.cards.promoCode:
+      en: Enter a promo code and get rewards
+      ru: Введите промокод и получите выгоду
+      az: Promo kodu daxil edin və üstünlüklər qazanın
+      cs: Zadejte promo kód a získejte výhody
+      de: Gib einen Aktionscode ein und sichere dir Vorteile
+      es: Introduce un código promocional y obtén ventajas
+      fr: Saisissez un code promo et profitez des avantages
+      hy: Մուտքագրեք պրոմոկոդը և ստացեք առավելություններ
+      it: Inserisci un codice promozionale e ottieni vantaggi
+      kk: Промокодты енгізіп, артықшылықтарға ие болыңыз
+      ms: Masukkan kod promo untuk menikmati manfaat
+      pt: Insira um código promocional e ganhe vantagens
+      sk: Zadajte promo kód a získajte výhody
+      sr: Унесите промо код и остварите погодности
+      tg: Рамзи таблиғотиро ворид кунед ва имтиёз гиред
+      th: ใส่รหัสโปรโมชันเพื่อรับสิทธิประโยชน์
+      uk: Введіть промокод і отримайте переваги
+      uz: Promokodni kiriting va imtiyozlarga ega boʻling
+      vi: Nhập mã khuyến mãi để nhận ưu đãi
+      zh: 输入优惠码，享受优惠
+    menu.cards.purchaseBonuses:
+      en: Choose a bonus package
+      ru: Выберите пакет бонусов
+      az: Bonus paketi seçin
+      cs: Vyberte si balíček bonusů
+      de: Wähle ein Bonuspaket
+      es: Elige un paquete de bonos
+      fr: Choisissez un pack de bonus
+      hy: Ընտրեք բոնուսների փաթեթ
+      it: Scegli un pacchetto bonus
+      kk: Бонус пакетін таңдаңыз
+      ms: Pilih pakej bonus
+      pt: Escolha um pacote de bônus
+      sk: Vyberte si balíček bonusov
+      sr: Изаберите пакет бонуса
+      tg: Бастаи бонусҳоро интихоб кунед
+      th: เลือกแพ็กเกจโบนัส
+      uk: Виберіть пакет бонусів
+      uz: Bonuslar paketini tanlang
+      vi: Chọn gói thưởng
+      zh: 选择奖励套餐
+    menu.cards.rates:
+      en: All about our rates
+      ru: Всё о наших тарифах
+      az: Tariflərimiz haqqında hər şey
+      cs: Vše o našich tarifech
+      de: Alles über unsere Tarife
+      es: Todo sobre nuestras tarifas
+      fr: Tout sur nos tarifs
+      hy: Ամեն ինչ մեր սակագների մասին
+      it: Tutto sulle nostre tariffe
+      kk: Тарифтеріміз туралы барлығы
+      ms: Semua tentang kadar kami
+      pt: Tudo sobre nossas tarifas
+      sk: Všetko o našich tarifách
+      sr: Све о нашим тарифама
+      tg: Ҳама чиз дар бораи тарофаҳои мо
+      th: ข้อมูลอัตราค่าบริการของเรา
+      uk: Усе про наші тарифи
+      uz: Tariflarimiz haqida barcha maʼlumotlar
+      vi: Thông tin về giá cước
+      zh: 了解我们的所有费率
+    menu.cards.documents:
+      en: Everything you need to know
+      ru: Всё, что нужно знать
+      az: Bilməli olduğunuz hər şey
+      cs: Vše, co potřebujete vědět
+      de: Alles, was du wissen musst
+      es: Todo lo que necesitas saber
+      fr: Tout ce que vous devez savoir
+      hy: Այն ամենը, ինչ պետք է իմանաք
+      it: Tutto quello che devi sapere
+      kk: Білуіңіз қажет барлық ақпарат
+      ms: Semua yang anda perlu tahu
+      pt: Tudo o que você precisa saber
+      sk: Všetko, čo potrebujete vedieť
+      sr: Све што треба да знате
+      tg: Ҳар чизе, ки бояд донед
+      th: ทุกสิ่งที่คุณต้องรู้
+      uk: Усе, що потрібно знати
+      uz: Bilishingiz kerak boʻlgan barcha maʼlumotlar
+      vi: Tất cả những điều bạn cần biết
+      zh: 您需要了解的信息
+    menu.cards.faq:
+      en: Frequently asked questions
+      ru: Часто задаваемые вопросы
+      az: Tez-tez verilən suallar
+      cs: Často kladené otázky
+      de: Häufig gestellte Fragen
+      es: Preguntas frecuentes
+      fr: Questions fréquentes
+      hy: Հաճախ տրվող հարցեր
+      it: Domande frequenti
+      kk: Жиі қойылатын сұрақтар
+      ms: Soalan lazim
+      pt: Perguntas frequentes
+      sk: Často kladené otázky
+      sr: Често постављана питања
+      tg: Саволҳои маъмул
+      th: คำถามที่พบบ่อย
+      uk: Поширені запитання
+      uz: Koʻp beriladigan savollar
+      vi: Câu hỏi thường gặp
+      zh: 常见问题解答
+    menu.cards.support:
+      en: Contact our support team
+      ru: Свяжитесь с поддержкой
+      az: Dəstək xidmətimizlə əlaqə saxlayın
+      cs: Kontaktujte naši podporu
+      de: Kontaktiere unseren Support
+      es: Contacta con nuestro equipo de soporte
+      fr: Contactez notre assistance
+      hy: Կապվեք մեր աջակցության թիմի հետ
+      it: Contatta la nostra assistenza
+      kk: Қолдау қызметіне хабарласыңыз
+      ms: Hubungi pasukan sokongan kami
+      pt: Fale com nosso suporte
+      sk: Kontaktujte našu podporu
+      sr: Обратите се нашој подршци
+      tg: Бо хадамоти дастгирӣ тамос гиред
+      th: ติดต่อทีมสนับสนุนของเรา
+      uk: Зв’яжіться з нашою підтримкою
+      uz: Yordam xizmatiga murojaat qiling
+      vi: Liên hệ đội ngũ hỗ trợ
+      zh: 联系我们的客服团队
+    menu.needHelp:
+      en: Need help?
+      ru: Нужна помощь?
+      az: Kömək lazımdır?
+      cs: Potřebujete pomoc?
+      de: Brauchst du Hilfe?
+      es: ¿Necesitas ayuda?
+      fr: Besoin d’aide ?
+      hy: Օգնությո՞ւն է պետք
+      it: Serve aiuto?
+      kk: Көмек керек пе?
+      ms: Perlukan bantuan?
+      pt: Precisa de ajuda?
+      sk: Potrebujete pomoc?
+      sr: Треба вам помоћ?
+      tg: Кумак лозим аст?
+      th: ต้องการความช่วยเหลือไหม
+      uk: Потрібна допомога?
+      uz: Yordam kerakmi?
+      vi: Bạn cần trợ giúp?
+      zh: 需要帮助吗？
+    menu.termsOfUse:
+      en: Terms of use
+      ru: Правила использования
+      az: İstifadə qaydaları
+      cs: Pravidla používání
+      de: Nutzungsbedingungen
+      es: Normas de uso
+      fr: Conditions d’utilisation
+      hy: Օգտագործման կանոններ
+      it: Condizioni d’uso
+      kk: Пайдалану ережелері
+      ms: Syarat penggunaan
+      pt: Termos de uso
+      sk: Pravidlá používania
+      sr: Правила коришћења
+      tg: Қоидаҳои истифода
+      th: ข้อกำหนดการใช้งาน
+      uk: Правила користування
+      uz: Foydalanish qoidalari
+      vi: Điều khoản sử dụng
+      zh: 使用规则
     menu.title:
       en: Menu
       ru: Меню
