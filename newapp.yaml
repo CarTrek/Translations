@@ -5776,7 +5776,7 @@ Sections:
       vi: mỗi phút chờ
       zh: 每分钟等待
     auth.agreement.terms.begin:
-      en: I agree with
+      en: I agree to the
       ru: Я согласен с
       cs: Souhlasím s
       fr: J’accepte les
@@ -5797,7 +5797,7 @@ Sections:
       vi: Tôi đồng ý với
       th: ฉันยอมรับ
     auth.agreement.terms.link:
-      en: Terms of use of the app
+      en: Terms of Use
       ru: Условиями использования приложения
       cs: podmínkami používání aplikace
       fr: conditions d’utilisation de l’application
@@ -5859,6 +5859,48 @@ Sections:
       zh: 处理我的个人数据
       vi: cho phép xử lý dữ liệu cá nhân của tôi
       th: ความยินยอมในการประมวลผลข้อมูลส่วนบุคคลของฉัน
+    auth.agreement.short.begin:
+      en: I consent to
+      ru: Я согласен на
+      cs: Souhlasím se
+      fr: Je consens au
+      az: Razıyam
+      de: Ich stimme der
+      es: Acepto el
+      it: Acconsento al
+      pt: Concordo com o
+      uk: Я погоджуюся на
+      sk: Súhlasím so
+      sr: Пристајем на
+      hy: Համաձայն եմ
+      kk: Мен
+      ms: Saya bersetuju dengan
+      tg: Ман
+      uz: Men
+      zh: 我同意
+      vi: Tôi đồng ý với
+      th: ฉันยินยอมให้
+    auth.agreement.short.link:
+      en: Data Processing
+      ru: обработку данных
+      cs: zpracováním osobních údajů
+      fr: traitement des données
+      az: məlumatların emalına
+      de: Datenverarbeitung zu
+      es: tratamiento de datos
+      it: trattamento dei dati
+      pt: tratamento de dados
+      uk: обробку даних
+      sk: spracovaním údajov
+      sr: обраду података
+      hy: տվյալների մշակմանը
+      kk: деректерді өңдеуге келісемін
+      ms: pemprosesan data
+      tg: ба коркарди маълумот розӣ ҳастам
+      uz: ma’lumotlarni qayta ishlashga roziman
+      zh: 处理数据
+      vi: việc xử lý dữ liệu
+      th: ประมวลผลข้อมูล
     auth.agreement.details:
       en: Details...
       ru: Подробнее...
@@ -6259,89 +6301,89 @@ Sections:
       vi: Tên quốc gia hoặc mã gọi quốc tế
       th: ชื่อประเทศหรือรหัสโทรศัพท์
     auth.signIn.delivery.max:
-      en: Get code in MAX
-      ru: Получить код в MAX
-      cs: Získat kód v MAX
-      fr: Recevoir le code dans MAX
-      az: Kodu MAX-da al
-      de: Code über MAX erhalten
-      es: Recibir código en MAX
-      it: Ricevi il codice su MAX
-      pt: Receber código no MAX
-      uk: Отримати код у MAX
-      sk: Získať kód v MAX
-      sr: Прими код у MAX-у
-      hy: Ստանալ կոդը MAX-ում
-      kk: Кодты MAX арқылы алу
-      ms: Dapatkan kod melalui MAX
-      tg: Гирифтани рамз дар MAX
-      uz: Kodni MAX orqali olish
-      zh: 通过 MAX 获取验证码
-      vi: Nhận mã qua MAX
-      th: รับรหัสผ่าน MAX
+      en: Send code to MAX
+      ru: Отправить код в MAX
+      cs: Poslat kód přes MAX
+      fr: Envoyer le code via MAX
+      az: Kodu MAX ilə göndər
+      de: Code per MAX senden
+      es: Enviar código por MAX
+      it: Invia codice su MAX
+      pt: Enviar código pelo MAX
+      uk: Надіслати код у MAX
+      sk: Odoslať kód cez MAX
+      sr: Пошаљи код преко MAX
+      hy: Ուղարկել կոդը MAX-ով
+      kk: Кодты MAX арқылы жіберу
+      ms: Hantar kod melalui MAX
+      tg: Фиристодани рамз тавассути MAX
+      uz: Kodni MAX orqali yuborish
+      zh: 通过 MAX 发送验证码
+      vi: Gửi mã qua MAX
+      th: ส่งรหัสทาง MAX
     auth.signIn.delivery.sms:
-      en: Get code by SMS
-      ru: Получить код по SMS
-      cs: Získat kód SMS zprávou
-      fr: Recevoir le code par SMS
-      az: Kodu SMS ilə al
-      de: Code per SMS erhalten
-      es: Recibir código por SMS
-      it: Ricevi il codice via SMS
-      pt: Receber código por SMS
-      uk: Отримати код через SMS
-      sk: Získať kód cez SMS
-      sr: Прими код SMS-ом
-      hy: Ստանալ կոդը SMS-ով
-      kk: Кодты SMS арқылы алу
-      ms: Dapatkan kod melalui SMS
-      tg: Гирифтани рамз тавассути SMS
-      uz: Kodni SMS orqali olish
-      zh: 通过短信获取验证码
-      vi: Nhận mã qua SMS
-      th: รับรหัสทาง SMS
+      en: Send code via SMS
+      ru: Отправить код по SMS
+      cs: Poslat kód přes SMS
+      fr: Envoyer le code par SMS
+      az: Kodu SMS ilə göndər
+      de: Code per SMS senden
+      es: Enviar código por SMS
+      it: Invia codice via SMS
+      pt: Enviar código por SMS
+      uk: Надіслати код через SMS
+      sk: Odoslať kód cez SMS
+      sr: Пошаљи код SMS-ом
+      hy: Ուղարկել կոդը SMS-ով
+      kk: Кодты SMS арқылы жіберу
+      ms: Hantar kod melalui SMS
+      tg: Фиристодани рамз тавассути SMS
+      uz: Kodni SMS orqali yuborish
+      zh: 通过短信发送验证码
+      vi: Gửi mã qua SMS
+      th: ส่งรหัสทาง SMS
     auth.signIn.delivery.smscTelegram:
-      en: Get code in Telegram
-      ru: Получить код в Telegram
-      cs: Získat kód v Telegramu
-      fr: Recevoir le code dans Telegram
-      az: Kodu Telegram-da al
-      de: Code über Telegram erhalten
-      es: Recibir código en Telegram
-      it: Ricevi il codice su Telegram
-      pt: Receber código no Telegram
-      uk: Отримати код у Telegram
-      sk: Získať kód v Telegrame
-      sr: Прими код у Telegram-у
-      hy: Ստանալ կոդը Telegram-ում
-      kk: Кодты Telegram арқылы алу
-      ms: Dapatkan kod melalui Telegram
-      tg: Гирифтани рамз дар Telegram
-      uz: Kodni Telegram orqali olish
-      zh: 通过 Telegram 获取验证码
-      vi: Nhận mã qua Telegram
-      th: รับรหัสผ่าน Telegram
+      en: Send code to Telegram
+      ru: Отправить код в Telegram
+      cs: Poslat kód přes Telegram
+      fr: Envoyer le code via Telegram
+      az: Kodu Telegram ilə göndər
+      de: Code per Telegram senden
+      es: Enviar código por Telegram
+      it: Invia codice su Telegram
+      pt: Enviar código pelo Telegram
+      uk: Надіслати код у Telegram
+      sk: Odoslať kód cez Telegram
+      sr: Пошаљи код преко Telegram
+      hy: Ուղարկել կոդը Telegram-ով
+      kk: Кодты Telegram арқылы жіберу
+      ms: Hantar kod melalui Telegram
+      tg: Фиристодани рамз тавассути Telegram
+      uz: Kodni Telegram orqali yuborish
+      zh: 通过 Telegram 发送验证码
+      vi: Gửi mã qua Telegram
+      th: ส่งรหัสทาง Telegram
     auth.signIn.delivery.whatsapp:
-      en: Get code in WhatsApp
-      ru: Получить код в WhatsApp
-      cs: Získat kód ve WhatsAppu
-      fr: Recevoir le code dans WhatsApp
-      az: Kodu WhatsApp-da al
-      de: Code über WhatsApp erhalten
-      es: Recibir código en WhatsApp
-      it: Ricevi il codice su WhatsApp
-      pt: Receber código no WhatsApp
-      uk: Отримати код у WhatsApp
-      sk: Získať kód vo WhatsAppe
-      sr: Прими код у WhatsApp-у
-      hy: Ստանալ կոդը WhatsApp-ում
-      kk: Кодты WhatsApp арқылы алу
-      ms: Dapatkan kod melalui WhatsApp
-      tg: Гирифтани рамз дар WhatsApp
-      uz: Kodni WhatsApp orqali olish
-      zh: 通过 WhatsApp 获取验证码
-      vi: Nhận mã qua WhatsApp
-      th: รับรหัสผ่าน WhatsApp
+      en: Send code to WhatsApp
+      ru: Отправить код в WhatsApp
+      cs: Poslat kód přes WhatsApp
+      fr: Envoyer le code via WhatsApp
+      az: Kodu WhatsApp ilə göndər
+      de: Code per WhatsApp senden
+      es: Enviar código por WhatsApp
+      it: Invia codice su WhatsApp
+      pt: Enviar código pelo WhatsApp
+      uk: Надіслати код у WhatsApp
+      sk: Odoslať kód cez WhatsApp
+      sr: Пошаљи код преко WhatsApp
+      hy: Ուղարկել կոդը WhatsApp-ով
+      kk: Кодты WhatsApp арқылы жіберу
+      ms: Hantar kod melalui WhatsApp
+      tg: Фиристодани рамз тавассути WhatsApp
+      uz: Kodni WhatsApp orqali yuborish
+      zh: 通过 WhatsApp 发送验证码
+      vi: Gửi mã qua WhatsApp
+      th: ส่งรหัสทาง WhatsApp
     auth.signIn.deliveryUnavailable:
       en: Service is temporarily unavailable. Try again.
       ru: Сервис временно недоступен. Попробуйте ещё раз.
@@ -6616,26 +6658,26 @@ Sections:
       vi: Xác nhận lại
       th: ยืนยันอีกครั้ง
     auth.signIn.submitCode:
-      en: Sign in
-      ru: Войти
-      cs: Přihlásit se
-      fr: Se connecter
-      az: Daxil ol
-      de: Anmelden
-      es: Iniciar sesión
-      it: Accedi
-      pt: Entrar
-      uk: Увійти
-      sk: Prihlásiť sa
-      sr: Пријави се
-      hy: Մուտք գործել
-      kk: Кіру
-      ms: Log masuk
-      tg: Ворид шудан
-      uz: Kirish
-      zh: 登录
-      vi: Đăng nhập
-      th: เข้าสู่ระบบ
+      en: Next
+      ru: Далее
+      cs: Další
+      fr: Suivant
+      az: Növbəti
+      de: Weiter
+      es: Siguiente
+      it: Avanti
+      pt: Avançar
+      uk: Далі
+      sk: Ďalej
+      sr: Даље
+      hy: Հաջորդը
+      kk: Келесі
+      ms: Seterusnya
+      tg: Баъдӣ
+      uz: Keyingi
+      zh: 下一步
+      vi: Tiếp theo
+      th: ถัดไป
     auth.signIn.verificationError:
       en: Could not confirm sign-in. Try again.
       ru: Не удалось подтвердить вход. Попробуйте ещё раз.
@@ -6764,9 +6806,9 @@ Sections:
       th: คำตอบยังไม่ได้รับการยืนยัน คำขอก่อนหน้าอาจยังอยู่ระหว่างประมวลผล
     auth.signUp.changePhone:
       en: Change phone number
-      ru: Изменить номер телефона
+      ru: Изменить номер
       cs: Změnit telefonní číslo
-      fr: Changer de numéro de téléphone
+      fr: Modifier le numéro
       az: Telefon nömrəsini dəyiş
       de: Telefonnummer ändern
       es: Cambiar número de teléfono
