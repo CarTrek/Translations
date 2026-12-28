@@ -1295,6 +1295,10 @@ Sections:
     clients.editor.penalties.OrderStartZones:
       en: Order start zones
       ru: Зоны начала заказа
+    notifications.MassImageDownload:
+      en: Mass photo download
+      ru: Массовое скачивание фото
+      uk: Масове завантаження фото
     notifications.UserUnderSupervisionLoggedIn:
       en: "A controlled user has logged in"
       ru: "Пользователь на контроле вошёл в приложение"

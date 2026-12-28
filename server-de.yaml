@@ -3274,3 +3274,23 @@ Sections:
       de: Rechte der Organisation geändert
     UnknownRights:
       de: 'Unbekannte Rechte:'
+    MassImageDownload:
+      de: Massenhafter Foto-Download
+    ImageViewLimitReached:
+      de: Tageslimit für Fotos ausgeschöpft
+    MassImageDownloadSpeedDescription:
+      de: "{group}: {window} Fotos in {minutes} Min., heute {today}. IP: {ip}"
+    MassImageDownloadLimitDescription:
+      de: "{group}: Das Tageslimit von {limit} Fotos ist ausgeschöpft, heute werden keine weiteren Fotos angezeigt. IP: {ip}"
+    ImageViewGroupCustomerDocuments:
+      de: Kundendokumente
+    ImageViewGroupInspects:
+      de: Inspektionsbilder
+    ImageViewGroupCarDefects:
+      de: Fahrzeugmängel
+    ImageViewGroupRefuelingChecks:
+      de: Tankbelege
+    ImageViewGroupCarDocuments:
+      de: Fahrzeugdokumente
+    ImageViewGroupSignupPhotos:
+      de: Registrierungsfotos

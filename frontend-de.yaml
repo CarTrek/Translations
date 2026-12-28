@@ -576,6 +576,8 @@ Sections:
       de: Galerie
     clients.editor.penalties.OrderStartZones:
       de: Startzonen der Bestellung
+    notifications.MassImageDownload:
+      de: Massenhafter Foto-Download
     notifications.UserUnderSupervisionLoggedIn:
       de: "Ein überwachter Benutzer hat sich angemeldet"
     notifications.UserDeviceChanged:

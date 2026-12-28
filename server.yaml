@@ -7598,3 +7598,43 @@ Sections:
     UnknownRights:
       en: 'Unknown rights:'
       ru: 'Неизвестные права:'
+    MassImageDownload:
+      en: Mass photo download
+      ru: Массовое скачивание фото
+      uk: Масове завантаження фото
+    ImageViewLimitReached:
+      en: Daily photo limit used up
+      ru: Исчерпан суточный лимит фото
+      uk: Вичерпано добовий ліміт фото
+    MassImageDownloadSpeedDescription:
+      en: "{group}: {window} photos in {minutes} min, {today} today. IP: {ip}"
+      ru: "{group}: {window} фото за {minutes} мин, за сутки {today}. IP: {ip}"
+      uk: "{group}: {window} фото за {minutes} хв, за добу {today}. IP: {ip}"
+    MassImageDownloadLimitDescription:
+      en: "{group}: the daily limit of {limit} photos is used up, no more photos are shown today. IP: {ip}"
+      ru: "{group}: исчерпан суточный лимит {limit} фото, новые фото сегодня не показываются. IP: {ip}"
+      uk: "{group}: вичерпано добовий ліміт {limit} фото, нові фото сьогодні не показуються. IP: {ip}"
+    ImageViewGroupCustomerDocuments:
+      en: Customers' documents
+      ru: Документы клиентов
+      uk: Документи клієнтів
+    ImageViewGroupInspects:
+      en: Inspection photos
+      ru: Фото осмотров
+      uk: Фото оглядів
+    ImageViewGroupCarDefects:
+      en: Car defects
+      ru: Дефекты машин
+      uk: Дефекти машин
+    ImageViewGroupRefuelingChecks:
+      en: Refuelling receipts
+      ru: Чеки заправок
+      uk: Чеки заправок
+    ImageViewGroupCarDocuments:
+      en: Car documents
+      ru: Документы машин
+      uk: Документи машин
+    ImageViewGroupSignupPhotos:
+      en: Registration photos
+      ru: Фото регистрации
+      uk: Фото реєстрації
