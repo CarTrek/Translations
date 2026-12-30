@@ -2187,6 +2187,82 @@ Sections:
     phone-confirmation.done:
       en: "Phone number is confirmed"
       ru: "Номер телефона подтверждён"
+    email-confirmation.title:
+      en: "Email"
+      ru: "Email"
+      sr: "Email"
+    email-confirmation.your-email:
+      en: "Your email in the account:"
+      ru: "Ваш email в аккаунте:"
+      sr: "Vaša email adresa u nalogu:"
+    email-confirmation.description:
+      en: "We will send an email with a confirmation link and a code to this address"
+      ru: "Отправим на этот адрес письмо со ссылкой и кодом для подтверждения"
+      sr: "Na ovu adresu ćemo poslati poruku sa linkom i kodom za potvrdu"
+    email-confirmation.change:
+      en: "Wrong address? Change it"
+      ru: "Ошибка в адресе? Исправить"
+      sr: "Greška u adresi? Ispravite je"
+    email-confirmation.enter-email:
+      en: "Enter your email"
+      ru: "Укажите ваш email"
+      sr: "Unesite svoju email adresu"
+    email-confirmation.change-description:
+      en: "The new address will replace the current one as soon as you confirm it"
+      ru: "Новый адрес заменит текущий, как только вы его подтвердите"
+      sr: "Nova adresa će zameniti trenutnu čim je potvrdite"
+    email-confirmation.keep:
+      en: "Keep {email}"
+      ru: "Оставить {email}"
+      sr: "Zadrži {email}"
+    email-confirmation.send:
+      en: "Send the confirmation email"
+      ru: "Отправить письмо для подтверждения"
+      sr: "Pošalji poruku za potvrdu"
+    email-confirmation.code-sent:
+      en: "We have sent an email to {email}. Enter the code from it"
+      ru: "Мы отправили письмо на {email}. Введите код из него"
+      sr: "Poslali smo poruku na {email}. Unesite kod iz nje"
+    email-confirmation.link-hint:
+      en: "Or tap the Confirm button in the email"
+      ru: "Или нажмите кнопку «Подтвердить» в письме"
+      sr: "Ili dodirnite dugme za potvrdu u poruci"
+    email-confirmation.resend:
+      en: "Send the email again"
+      ru: "Отправить письмо ещё раз"
+      sr: "Pošalji poruku ponovo"
+    email-confirmation.checking-link:
+      en: "Confirming your email…"
+      ru: "Подтверждаем ваш email…"
+      sr: "Potvrđujemo vašu email adresu…"
+    email-confirmation.done:
+      en: "Email is confirmed"
+      ru: "Email подтверждён"
+      sr: "Email adresa je potvrđena"
+    email-confirmation.done-description:
+      en: "Thank you! You can go back to the app"
+      ru: "Спасибо! Можно вернуться в приложение"
+      sr: "Hvala! Možete se vratiti u aplikaciju"
+    email-confirmation.continue:
+      en: "Continue"
+      ru: "Продолжить"
+      sr: "Nastavi"
+    email-confirmation.prompt-title:
+      en: "Confirm your email"
+      ru: "Подтвердите ваш email"
+      sr: "Potvrdite svoju email adresu"
+    email-confirmation.prompt-message:
+      en: "We send receipts, important notices and account recovery links to it. It takes a minute."
+      ru: "На него приходят чеки, важные уведомления и ссылки для восстановления доступа. Это займёт минуту."
+      sr: "Na nju šaljemo račune, važna obaveštenja i linkove za oporavak naloga. Potrebno je samo minut."
+    email-confirmation.prompt-confirm:
+      en: "Confirm now"
+      ru: "Подтвердить сейчас"
+      sr: "Potvrdi sada"
+    email-confirmation.prompt-later:
+      en: "Not now"
+      ru: "Не сейчас"
+      sr: "Ne sada"
     signin.enter-phone-number:
       en: "Enter phone number"
       ru: "Ввести номер телефона"
